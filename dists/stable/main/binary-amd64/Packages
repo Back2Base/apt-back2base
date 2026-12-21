@@ -1,14 +1,14 @@
 Package: back2base
-Version: 0.126.0
+Version: 0.127.0
 Architecture: amd64
 Maintainer: Ramsey McGrath <ramseymcgrath@gmail.com>
-Installed-Size: 13188
+Installed-Size: 13208
 Depends: docker.io | docker-ce
-Filename: pool/main/back2base_0.126.0_linux_amd64.deb
-Size: 5018684
-MD5sum: f9c9ed3b2e1787041997bd47df5800b1
-SHA1: 4732f11c00bb9945ea739672c4525846b1fbfdde
-SHA256: dfada2a1ab7a9eb0ed465e9612be8a6c74e56c79c202b29dd2bee63c0398e631
+Filename: pool/main/back2base_0.127.0_linux_amd64.deb
+Size: 5026496
+MD5sum: 61726855d7e77f1b1c81cd52b9321e82
+SHA1: 702c81a830916f2dab58c5cc18333853385faa0c
+SHA256: afddd85e7200e06e3c656e5acf89c861ee8c8937bc3b26673a72435c54ca0c4b
 Section: devel
 Priority: optional
 Homepage: https://back2base.net
